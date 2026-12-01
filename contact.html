@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Try the Royal Heating & Cooling project inquiry form.">
+  <title>Contact | Royal Heating &amp; Cooling</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+  <script src="contact.js" defer></script>
+</head>
+<body data-page="contact">
+  <div id="site-header"></div>
+  <main id="main-content" tabindex="-1">
+    <section class="page-intro">
+      <div class="container">
+        <p class="eyebrow">Contact</p>
+        <h1>Request service.</h1>
+        <p>Tell us what’s happening with your heating or cooling system, or share what you’re planning for your home.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-layout">
+        <form class="contact-form" id="service-request" aria-labelledby="request-heading" aria-describedby="demo-note">
+          <h2 id="request-heading">Service inquiry</h2>
+          <p class="form-note" id="demo-note">This is a class demo. Use sample details to try the form. Your information stays on this page.</p>
+
+          <fieldset>
+            <legend>Your details</legend>
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="full-name">Full name <span>(required)</span></label>
+                <input id="full-name" name="full-name" type="text" autocomplete="name" accesskey="n" required>
+              </div>
+              <div class="form-field">
+                <label for="email">Email address <span>(required)</span></label>
+                <input id="email" name="email" type="email" autocomplete="email" required>
+              </div>
+              <div class="form-field">
+                <label for="phone">Phone number</label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel">
+              </div>
+              <div class="form-field">
+                <label for="city">City or town</label>
+                <input id="city" name="city" type="text" autocomplete="address-level2">
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Project details</legend>
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="service">Type of service <span>(required)</span></label>
+                <select id="service" name="service" required>
+                  <option value="">Select a service</option>
+                  <option value="heating">Heating</option>
+                  <option value="cooling">Air conditioning</option>
+                  <option value="air-quality">Indoor air quality</option>
+                  <option value="maintenance">Maintenance</option>
+                  <option value="installation">System installation or replacement</option>
+                  <option value="other">Something else</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="equipment">Equipment or system</label>
+                <input id="equipment" name="equipment" type="text" list="equipment-options" placeholder="Choose a suggestion or type your own">
+                <datalist id="equipment-options">
+                  <option value="Boiler"></option>
+                  <option value="Central air conditioner"></option>
+                  <option value="Ductless mini-split"></option>
+                  <option value="Furnace"></option>
+                  <option value="Heat pump"></option>
+                </datalist>
+              </div>
+              <div class="form-field form-field-wide form-budget">
+                <div class="budget-heading">
+                  <label for="budget">Estimated project budget</label>
+                  <output id="budget-value" for="budget" aria-hidden="true">Undecided</output>
+                </div>
+                <input id="budget" name="budget" type="range" min="0" max="25000" step="500" value="0" aria-valuetext="Undecided">
+                <div class="range-endpoints" aria-hidden="true">
+                  <span>Undecided</span>
+                  <span>$25,000+</span>
+                </div>
+              </div>
+              <div class="form-field form-field-wide">
+                <label for="details">How can we help? <span>(required)</span></label>
+                <textarea id="details" name="details" rows="5" required></textarea>
+              </div>
+            </div>
+          </fieldset>
+
+          <div class="form-actions">
+            <button class="button button-primary" type="submit" disabled>Submit demo request</button>
+            <p class="form-status" id="request-status" tabindex="-1" hidden></p>
+            <noscript><p class="form-note">Enable JavaScript to try the demo form.</p></noscript>
+          </div>
+        </form>
+
+        <aside class="contact-aside" aria-labelledby="inquiry-help-heading">
+          <div class="contact-info">
+            <h2 id="inquiry-help-heading">What to include</h2>
+            <p>Share the type of system you have, what changed, and when you first noticed the issue. For a new installation, share your timeline and which rooms need attention.</p>
+            <a href="services.html">Explore our services <span aria-hidden="true">→</span></a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+</body>
+</html>
