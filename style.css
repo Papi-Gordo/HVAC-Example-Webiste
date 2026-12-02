@@ -153,7 +153,6 @@ a.project-card:hover { border-color: var(--blue); }
 .portfolio-copy p:not(.eyebrow) { color: var(--muted); }
 .quote-card { margin: 0; border: 1px solid var(--line); border-radius: var(--radius); background: white; padding: 25px; }
 .quote-card blockquote { margin: 0 0 20px; font-size: 1.05rem; }
-.quote-card blockquote::before { content: open-quote; color: var(--blue); font: 3rem/.8 Georgia, serif; display: block; margin-bottom: 10px; }
 .quote-card figcaption { font-size: .88rem; font-weight: 700; color: var(--blue-dark); }
 
 .site-footer { background: var(--navy); color: #d1dfed; }
